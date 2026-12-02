@@ -405,10 +405,14 @@ public class MainActivity extends Activity {
             });
         }
 
-        /** 다른 앱에서 넘겨받은 문서를 닫았을 때: 이 앱을 뒤로 보내 그 앱 화면으로 돌아간다 */
+        /**
+         * 다른 앱(텔레그램 등)에서 넘겨받은 문서를 닫았을 때: 이 화면을 끝낸다.
+         * 뒤로 보내기(moveTaskToBack)는 홈 화면이 나오는 기기가 있어, 끝내야 안드로이드가 문서를 열어 준 앱으로 돌려보낸다.
+         * 고치던 내용은 닫기 전에 저장·임시저장·버리기를 이미 골랐으므로 사라지지 않는다.
+         */
         @JavascriptInterface
         public void leave() {
-            runOnUiThread(() -> moveTaskToBack(true));
+            runOnUiThread(MainActivity.this::finish);
         }
 
         @JavascriptInterface

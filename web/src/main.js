@@ -437,7 +437,7 @@ function about() {
     el('h4', { text: '오픈소스' }),
     el('p', { class: 'small', text: 'rhwp (MIT) · docx-preview (Apache-2.0) · pptx-renderer (Apache-2.0) · PDF.js (Apache-2.0) · pdf-lib (MIT) · SheetJS (Apache-2.0) · JSZip (MIT) · PptxGenJS (MIT) · cfb (Apache-2.0)' }),
     el('p', { class: 'small', text: '글꼴: 네이버 나눔글꼴·마루부리, 배달의민족 글꼴, 학교안심 글꼴, Noto Sans/Serif KR, Pretendard, SUIT, Wanted Sans, LINE Seed, 리디바탕, KCC-한빛, D2Coding, 구글 한글 글꼴 등 — 모두 SIL Open Font License 1.1' }),
-    el('p', { class: 'small', text: '문서 편집기 1.6' })));
+    el('p', { class: 'small', text: '문서 편집기 1.7' })));
 }
 
 // ───────── 기본 앱 설정 ─────────
